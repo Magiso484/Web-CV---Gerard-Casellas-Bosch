@@ -1,0 +1,78 @@
+Web CV: Gerard Casellas Bosch
+This repository contains the HTML and CSS code for the personal portfolio website of Gerard Casellas Bosch, a fictional UX/UI Designer. The project is based on a design provided in Figma.
+
+Project Analysis: User Profile
+To guide the design and structure of this portfolio, a primary user persona (the target audience) was created.
+
+Persona: Elena Valdés
+Role: Senior Tech Recruiter
+
+Company: A fast-growing tech startup in Barcelona.
+
+Age: 34
+
+Goals:
+
+Quickly identify promising UX/UI design candidates for a mid-level position.
+
+Understand a designer's process, not just their final work.
+
+Find someone with strong interaction design skills and a good visual aesthetic.
+
+Easily find a candidate's experience (CV) and portfolio projects.
+
+Frustrations:
+
+Websites that are slow, hard to navigate, or broken on mobile.
+
+Portfolios that are all "fluff" and don't clearly explain the designer's role or the project's results.
+
+Having to hunt for a link to a resume or contact information.
+
+"Cookie-cutter" portfolios that all look the same.
+
+How this website serves Elena: The site is designed to be scannable. Elena can immediately see "Who" Gerard is (photo, name), "What" he does (UX/UI Designer), and "Why" he is valuable (the "User-Focused" and "Clean & Simple" key elements). This hook is "above the fold." As she scrolls, she gets a logical flow of information that matches her screening process: About (personality/fit), Experience (credentials), and Portfolio (proof of skill). The contact info is in the footer, a predictable and easy-to-find location.
+
+Project Analysis: Information Architecture
+The information architecture (IA) of this website is a linear, single-page narrative. The goal is to guide the user (like our persona, Elena) through a logical story that answers their questions in the order they would naturally ask them.
+
+The structure is broken down into three main parts: Header, Body, and Footing.
+
+Header: This is the global navigation. It remains at the top and provides immediate access to all key sections of the page via anchor links (Home, About, Experience, Portfolio, Contact). This serves users who want to jump directly to a specific piece of information. The "Gerard" logo also functions as a "Home" button, a common and intuitive web convention.
+
+Body: This is the core content, itself split into two parts:
+
+"Foto/Introducció" (Hero Section): This is the most critical part of the IA. It's designed to capture attention and deliver the most important information immediately. It's split 40/60 between the visual (the Foto) and the textual (Intro + Frame 5). This asymmetry is a deliberate choice to be visually engaging. The information here is hierarchical:
+
+Gerard's Name (H1) and Title (H2)
+
+A short, descriptive bio (P)
+
+The "Key Elements" (Frame 5), which act as a summary of his entire value proposition. A recruiter can learn 80% of what they need to know just from this section.
+
+"Info" (Main Content): This section contains the proof and details. The flow is deliberate:
+
+About Me: Establishes a personal connection and his design philosophy.
+
+Experience/Studies: Builds credibility by listing his professional and academic history.
+
+Portfolio: This is the climax of the narrative. After establishing who he is and what he's done, we present the evidence of his work.
+
+Footing (Footer): This is the final Call to Action (CTA). After the user has seen his work, the next logical step is to contact him. The footer contains his direct contact details, making it easy for a recruiter to take the next step without having to search.
+
+This top-to-bottom flow mirrors a conversation: introduction, background, proof of work, and conclusion.
+
+Project Analysis: Visual Design
+The visual design is built on the principles of minimalism, clarity, and professionalism. The goal is to create a clean, modern aesthetic that makes the content (Gerard's projects and experience) the true hero of the page.
+
+Color Palette: The palette is intentionally limited. The primary colors are black (for text, #333), white (for the background, #ffffff), and light gray (for the main body, #f8f8f8). This high-contrast, neutral base ensures maximum readability and a clean, uncluttered feel. Two accent colors—a muted purple (#6a5a82) and a deeper blue-purple (#4a4e69)—are used exclusively in the "Key Elements" (Frame 5) block. This is a strategic decision. It draws the user's eye to this important section immediately, making his core skills stand out, while also adding a touch of modern creativity and personality without overwhelming the design.
+
+Typography: A two-font strategy is used to create a clear hierarchy.
+
+Logo ("Gerard"): A sophisticated, high-contrast serif font (like 'Playfair Display') is used. This gives the brand a unique, elegant, and memorable signature.
+
+All Other Text: A clean, highly legible sans-serif font (like 'Lato' or the system UI font) is used for all navigation, headings (H1, H2, H3), and body copy. This ensures that the information is accessible and easy to read. Visual hierarchy is achieved through variations in font size, weight (bold vs. regular), and color (black vs. gray) to clearly distinguish between section titles, project titles, and descriptive text.
+
+Layout & Spacing: The layout is based on a strong, asymmetrical grid in the hero section (40% image, 60% text) to create a dynamic and engaging first impression. Below the hero, the layout switches to a single-column, centered design with a maximum width (900px) for all content sections. This is crucial for readability, as it prevents text lines from becoming uncomfortably long. Generous whitespace (margins and padding) is used throughout the design. This "breathing room" is intentional; it separates content sections, reduces cognitive load, and guides the user's eye smoothly down the page, giving the entire portfolio a polished and professional feel.
+
+Link to the Figma Project
