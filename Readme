@@ -34,7 +34,7 @@ Having to hunt for a link to a resume or contact information.
 How this website serves Elena: The site is designed to be scannable. Elena can immediately see "Who" Gerard is (photo, name), "What" he does (UX/UI Designer), and "Why" he is valuable (the "User-Focused" and "Clean & Simple" key elements). This hook is "above the fold." As she scrolls, she gets a logical flow of information that matches her screening process: About (personality/fit), Experience (credentials), and Portfolio (proof of skill). The contact info is in the footer, a predictable and easy-to-find location.
 
 Project Analysis: Information Architecture
-The information architecture (IA) of this website is a linear, single-page narrative. The goal is to guide the user (like our persona, Elena) through a logical story that answers their questions in the order they would naturally ask them.
+The information architecture of this website is a linear, single-page narrative. The goal is to guide the user (like our persona, Elena) through a logical story that answers their questions in the order they would naturally ask them.
 
 The structure is broken down into three main parts: Header, Body, and Footing.
 
@@ -42,7 +42,7 @@ Header: This is the global navigation. It remains at the top and provides immedi
 
 Body: This is the core content, itself split into two parts:
 
-"Foto/Introducció" (Hero Section): This is the most critical part of the IA. It's designed to capture attention and deliver the most important information immediately. It's split 40/60 between the visual (the Foto) and the textual (Intro + Frame 5). This asymmetry is a deliberate choice to be visually engaging. The information here is hierarchical:
+"Foto/Introducció" (Hero Section): This is the most critical part of the information architecture. It's designed to capture attention and deliver the most important information immediately. It's split 40/60 between the visual (the Foto) and the textual (Intro + Frame 5). This asymmetry is a deliberate choice to be visually engaging. The information here is hierarchical:
 
 Gerard's Name (H1) and Title (H2)
 
